@@ -1,1 +1,1 @@
-Welcome to the vankwartalesmodding wiki!
+Welcome to the Vank Wartales Modding Wiki!
